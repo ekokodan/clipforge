@@ -1,0 +1,23 @@
+#!/bin/bash
+# ClipForge Startup Commands
+
+# === BACKEND ===
+# Terminal 1:
+cd ~/Downloads/clipforge/backend
+source venv/bin/activate
+# Set your API keys (or create .env file):
+# export ANTHROPIC_API_KEY=your-key
+# export OPENAI_API_KEY=your-key
+python run.py
+# Runs on http://localhost:5051
+
+# === FRONTEND ===
+# Terminal 2:
+cd ~/Downloads/clipforge/frontend
+npm run dev
+# Runs on http://localhost:5174
+
+# === NOTES ===
+# - Backend requires: ANTHROPIC_API_KEY (Claude) and OPENAI_API_KEY (Whisper)
+# - Create ~/Downloads/clipforge/backend/.env with these keys
+# - FFmpeg must be installed: brew install ffmpeg

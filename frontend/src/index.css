@@ -1,0 +1,101 @@
+@import "tailwindcss";
+
+@theme {
+  --font-sans: 'Inter', system-ui, sans-serif;
+  --font-mono: 'JetBrains Mono', monospace;
+  
+  /* Custom colors */
+  --color-forge-50: #f5f3ff;
+  --color-forge-100: #ede9fe;
+  --color-forge-200: #ddd6fe;
+  --color-forge-300: #c4b5fd;
+  --color-forge-400: #a78bfa;
+  --color-forge-500: #8b5cf6;
+  --color-forge-600: #7c3aed;
+  --color-forge-700: #6d28d9;
+  --color-forge-800: #5b21b6;
+  --color-forge-900: #4c1d95;
+  
+  --color-cyan-glow: #06b6d4;
+}
+
+/* Custom scrollbar */
+::-webkit-scrollbar {
+  width: 8px;
+  height: 8px;
+}
+
+::-webkit-scrollbar-track {
+  background: #1e293b;
+  border-radius: 4px;
+}
+
+::-webkit-scrollbar-thumb {
+  background: #475569;
+  border-radius: 4px;
+}
+
+::-webkit-scrollbar-thumb:hover {
+  background: #64748b;
+}
+
+/* Video player styling */
+video::-webkit-media-controls {
+  background: linear-gradient(to top, rgba(0, 0, 0, 0.8), transparent);
+}
+
+/* Glow effects */
+.glow-purple {
+  box-shadow: 0 0 40px rgba(139, 92, 246, 0.3);
+}
+
+.glow-cyan {
+  box-shadow: 0 0 40px rgba(6, 182, 212, 0.3);
+}
+
+/* Gradient text */
+.gradient-text {
+  background: linear-gradient(135deg, #8b5cf6 0%, #06b6d4 100%);
+  -webkit-background-clip: text;
+  -webkit-text-fill-color: transparent;
+  background-clip: text;
+}
+
+/* Timeline styling */
+.timeline-track {
+  background: linear-gradient(90deg, 
+    #1e293b 0%, 
+    #334155 50%, 
+    #1e293b 100%
+  );
+}
+
+/* Pulse animation for processing */
+@keyframes pulse-glow {
+  0%, 100% {
+    box-shadow: 0 0 20px rgba(139, 92, 246, 0.4);
+  }
+  50% {
+    box-shadow: 0 0 40px rgba(139, 92, 246, 0.8);
+  }
+}
+
+.pulse-glow {
+  animation: pulse-glow 2s ease-in-out infinite;
+}
+
+/* Clip selection highlight */
+.clip-selected {
+  background: linear-gradient(90deg, 
+    rgba(139, 92, 246, 0.3) 0%,
+    rgba(6, 182, 212, 0.3) 100%
+  );
+  border: 2px solid rgba(139, 92, 246, 0.6);
+}
+
+/* Glass effect */
+.glass {
+  background: rgba(15, 23, 42, 0.8);
+  backdrop-filter: blur(16px);
+  border: 1px solid rgba(255, 255, 255, 0.1);
+}
